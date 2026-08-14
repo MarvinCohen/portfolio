@@ -10,12 +10,14 @@ en:
     cv: "履歴 CV"
   hero:
     status: "Available: first position or freelance work"
-    title_role_accent: "Web"
+    title_role_accent: "Web & AI"
     title_role: "Developer"
     phrases:
       - "I build Ruby on Rails applications."
       - "From idea to production deployment."
       - "Hotwire, PostgreSQL and clean code."
+      - "I automate your repetitive tasks with AI."
+      - "Websites and automations that run on their own."
     cta_projects: "View my projects →"
     cta_contact: "Get in touch"
     scroll: "SCROLL ↓"
@@ -67,10 +69,33 @@ en:
         - "Client area: loyalty, treatment history, messaging"
         - "Online shop and gift cards"
         - "Mobile-first interface faithful to the studio's mockups"
+    prospection_auto:
+      badge: "Personal"
+      tagline: "AI-automated sales prospecting"
+      desc: "A system that finds leads, writes a personalized email for each one with AI and tracks replies, on autopilot. A local web dashboard lets me supervise everything and reply from the same page."
+      role: "Full solo design and development (Python): lead collection, AI email writing, reply detection, follow-ups and a control dashboard."
+      context: "A tool I built for my own freelance activity, to automate finding and first-contacting potential clients."
+      features:
+        - "Automatic collection of lead email addresses from OpenStreetMap open data"
+        - "A personalized email per lead written with AI (Claude), based on their real website"
+        - "Detection of genuine replies, excluding out-of-office auto-responders"
+        - "Scheduled follow-ups and a web dashboard to pilot everything and reply"
+    publication_reseaux:
+      badge: "Personal"
+      tagline: "AI-generated social media videos"
+      desc: "A pipeline that generates a short social video every day: the AI writes the concept, generates the video, burns in a hook and writes the caption, then drops everything as a draft ready to publish."
+      role: "Full solo design and development (Python): AI orchestration, video generation, automated editing and upload through the platform API."
+      context: "A personal tool to automate my social media presence, with a human check before every publication."
+      features:
+        - "AI video generation (Google Veo) from a simple idea"
+        - "On-screen hook and caption written automatically by AI (Claude)"
+        - "Automated editing (brand outro) with ffmpeg"
+        - "Daily draft upload via API, publishing approved by hand"
   skills:
     backend: "Backend"
     frontend: "Frontend"
     tools: "Tools"
+    automation: "Automation & AI"
   about:
     p1_html: "I am a <strong>web developer</strong> specialized in <strong>Ruby on Rails</strong>. I enjoy building complete applications, from data modeling all the way to production deployment."
     p2_html: "After an intensive bootcamp at <strong>Le Wagon</strong>, I designed and shipped my own projects, such as Noctilio, and worked as part of a team on more ambitious applications like Teams Up. I care about <strong>clear, tested and well-commented code</strong>."

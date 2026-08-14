@@ -11,11 +11,13 @@ fr:
   hero:
     status: "Disponible : premier poste ou mission freelance"
     title_role_accent: "Développeur"
-    title_role: "Web"
+    title_role: "Web & IA"
     phrases:
       - "Je construis des applications Ruby on Rails."
       - "De l'idée au déploiement en production."
       - "Hotwire, PostgreSQL et du code propre."
+      - "J'automatise vos tâches répétitives avec l'IA."
+      - "Des sites web et des automatisations qui tournent seules."
     cta_projects: "Voir mes projets →"
     cta_contact: "Me contacter"
     scroll: "SCROLL ↓"
@@ -67,10 +69,33 @@ fr:
         - "Espace cliente : fidélité, historique des soins, messagerie"
         - "Boutique en ligne et cartes cadeaux"
         - "Interface mobile-first fidèle aux maquettes du studio"
+    prospection_auto:
+      badge: "Perso"
+      tagline: "Prospection commerciale automatisée par IA"
+      desc: "Système qui trouve des prospects, rédige un mail personnalisé pour chacun avec l'IA et suit les réponses, en pilote automatique. Un tableau de bord web local permet de tout superviser et de répondre depuis la même page."
+      role: "Conception et développement complet en solo (Python) : collecte des prospects, rédaction des mails par IA, détection des réponses, relances et interface de pilotage."
+      context: "Outil que j'ai construit pour ma propre activité de freelance, afin d'automatiser la recherche et le premier contact de clients potentiels."
+      features:
+        - "Collecte automatique d'adresses de prospects à partir des données ouvertes OpenStreetMap"
+        - "Rédaction d'un mail personnalisé par prospect avec l'IA (Claude), selon son site web réel"
+        - "Détection des vraies réponses en excluant les réponses automatiques d'absence"
+        - "Relances programmées et tableau de bord web pour tout piloter et répondre"
+    publication_reseaux:
+      badge: "Perso"
+      tagline: "Création et publication de vidéos réseaux par IA"
+      desc: "Pipeline qui génère chaque jour une vidéo courte pour les réseaux : l'IA écrit le concept, génère la vidéo, incruste une accroche et rédige la légende, puis dépose le tout en brouillon prêt à publier."
+      role: "Conception et développement complet en solo (Python) : orchestration de l'IA, génération vidéo, montage automatisé et dépôt via l'API de la plateforme."
+      context: "Outil personnel pour automatiser ma présence sur les réseaux sociaux, avec une validation humaine avant chaque publication."
+      features:
+        - "Génération de la vidéo par IA (Google Veo) à partir d'une simple idée"
+        - "Accroche à l'écran et légende rédigées automatiquement par l'IA (Claude)"
+        - "Montage automatisé (habillage de marque, carton de fin) avec ffmpeg"
+        - "Dépôt quotidien en brouillon via l'API, publication validée à la main"
   skills:
     backend: "Backend"
     frontend: "Frontend"
     tools: "Outils"
+    automation: "Automatisation & IA"
   about:
     p1_html: "Je suis <strong>développeur web</strong>, spécialisé en <strong>Ruby on Rails</strong>. J'aime construire des applications complètes, de la modélisation des données jusqu'au déploiement en production."
     p2_html: "Après une formation intensive au <strong>Wagon</strong>, j'ai conçu et mis en ligne mes propres projets, comme Noctilio, et travaillé en équipe sur des applications plus ambitieuses comme Teams Up. J'attache de l'importance à un <strong>code clair, testé et bien commenté</strong>."

@@ -35,6 +35,21 @@ class Project
       name: "Biche",
       stack: ["Rails", "Stimulus", "SCSS", "Stripe", "PostgreSQL", "Mobile-first"],
       private_project: true
+    ),
+    # Outil perso d'automatisation de la prospection commerciale (Python + IA).
+    # private_project: true car le code n'est pas public -> bouton "Me contacter".
+    new(
+      slug: "prospection-auto",
+      name: "Prospection auto",
+      stack: ["Python", "Claude API", "API Gmail", "OpenStreetMap", "launchd", "Dashboard web"],
+      private_project: true
+    ),
+    # Outil perso d'automatisation de la creation et publication de videos reseaux (Python + IA).
+    new(
+      slug: "publication-reseaux",
+      name: "Publication réseaux",
+      stack: ["Python", "Claude API", "Google Veo", "API TikTok", "ffmpeg", "launchd"],
+      private_project: true
     )
   ].freeze
 
